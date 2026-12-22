@@ -45,7 +45,7 @@ Bu sonuçların hepsi tek bir bilgisayardan: Windows 11, %150 ölçekli 2560×14
 
 ## Kullanım
 
-1. Programı derleyin (aşağıda) ya da varsa [Releases](../../releases) bölümünden `FareGecis.exe` dosyasını indirin.
+1. [Releases](../../releases/latest) bölümünden `FareGecis.exe` dosyasını indirin ya da programı kendiniz derleyin (aşağıda).
 2. `FareGecis.exe` dosyasını çalıştırın. Saatin yanında iki küçük ekran simgesi çıkar.
 3. Simgeye tıklayarak **Duraklat**, **Devam** veya **Çıkış** seçin.
 

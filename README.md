@@ -45,7 +45,7 @@ All of this comes from one PC: Windows 11, a 2560×1440 laptop screen at 150% sc
 
 ## Use it
 
-1. Build it (below), or download `FareGecis.exe` from [Releases](../../releases) if one is available.
+1. Download `FareGecis.exe` from [Releases](../../releases/latest), or build it yourself (below).
 2. Run `FareGecis.exe`. An icon with two small screens appears near the clock.
 3. Click the icon to pause (**Duraklat**), resume (**Devam**) or exit (**Çıkış**). The menu is in Turkish.
 
