@@ -4,6 +4,8 @@
 
 [Türkçe](README.tr.md)
 
+**[Download for Windows 11](../../raw/main/download/FareGecis.exe)** · [How to use it](#use-it) · [Limits](#limits)
+
 ![The same mouse move with and without FareGecis](docs/en/demo.gif)
 
 FareGecis (Turkish for "mouse crossing") is one small Windows program with no installer and no settings. If the cursor leaves one screen 10% from the top, it enters the other screen 10% from the top. Move straight back and you land where you started, within 1 pixel.
@@ -45,13 +47,17 @@ All of this comes from one PC: Windows 11, a 2560×1440 laptop screen at 150% sc
 
 ## Use it
 
-1. Download `FareGecis.exe` from [Releases](../../releases/latest), or build it yourself (below).
+1. [Download `FareGecis.exe`](../../raw/main/download/FareGecis.exe) (157 KB, 64-bit), or build it yourself (below).
 2. Run `FareGecis.exe`. An icon with two small screens appears near the clock.
 3. Click the icon to pause (**Duraklat**), resume (**Devam**) or exit (**Çıkış**). The menu is in Turkish.
 
 `Ctrl+Alt+Shift+F12` closes it at any time.
 
-The program is not code-signed, so Windows SmartScreen may warn you about a downloaded copy.
+The program is not code-signed, so Windows SmartScreen may warn you about a downloaded copy. SHA-256 of version 1.0.0:
+
+```
+f613de2ffdb89cea2d99dfe27b68f2707743a48851cf478e6431a2c2c083f15c
+```
 
 **Start with Windows:** press `Win+R`, open `shell:startup`, and put a shortcut to `FareGecis.exe` there.
 

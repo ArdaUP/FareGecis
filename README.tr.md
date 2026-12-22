@@ -4,6 +4,8 @@
 
 [English](README.md)
 
+**[Windows 11 için indir](../../raw/main/download/FareGecis.exe)** · [Kullanım](#kullanım) · [Sınırlar](#sınırlar)
+
 ![Aynı fare hareketi, FareGecis olmadan ve FareGecis ile](docs/tr/demo.gif)
 
 FareGecis, kurulumu ve ayarı olmayan tek bir küçük Windows programıdır. Fare bir ekrandan üstten %10'da çıkarsa diğer ekrana da üstten %10'da girer. Düz geri dönerseniz en fazla 1 piksel farkla başladığınız yere gelirsiniz.
@@ -45,13 +47,17 @@ Bu sonuçların hepsi tek bir bilgisayardan: Windows 11, %150 ölçekli 2560×14
 
 ## Kullanım
 
-1. [Releases](../../releases/latest) bölümünden `FareGecis.exe` dosyasını indirin ya da programı kendiniz derleyin (aşağıda).
+1. [`FareGecis.exe` dosyasını indirin](../../raw/main/download/FareGecis.exe) (157 KB, 64 bit) ya da programı kendiniz derleyin (aşağıda).
 2. `FareGecis.exe` dosyasını çalıştırın. Saatin yanında iki küçük ekran simgesi çıkar.
 3. Simgeye tıklayarak **Duraklat**, **Devam** veya **Çıkış** seçin.
 
 `Ctrl+Alt+Shift+F12` programı her an kapatır.
 
-Program dijital olarak imzalı değildir; indirilen kopyada Windows SmartScreen uyarı verebilir.
+Program dijital olarak imzalı değildir; indirilen kopyada Windows SmartScreen uyarı verebilir. 1.0.0 sürümünün SHA-256 değeri:
+
+```
+f613de2ffdb89cea2d99dfe27b68f2707743a48851cf478e6431a2c2c083f15c
+```
 
 **Windows ile başlatmak için:** `Win+R` ile `shell:startup` klasörünü açıp `FareGecis.exe` kısayolunu oraya koyun. Programı taşırsanız kısayolu yenileyin.
 
